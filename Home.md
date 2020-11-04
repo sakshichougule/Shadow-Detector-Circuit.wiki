@@ -1,4 +1,11 @@
 # Welcome to the Shadow-Detector-Circuit
 
-Please follow the link to view the whole project
-URL : https://github.com/Rutujakage1/Shadow-Detector-Circuit/
+## Branch: Electronics and Communications Engineering
+
+### The Team Members and their details are:
+
+  | Sl.No | Name | Roll No.|
+ | --- | --- |-----------|
+  | 1| Ruthika Hosmani |172|
+ | 2 | Rutuja Kage |173|
+   |3|Sakshi Chougule|180|
